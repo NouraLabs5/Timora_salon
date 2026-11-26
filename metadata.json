@@ -1,0 +1,6 @@
+{
+  "name": "TIMORA",
+  "description": "TIMORA — Smart Salon Management System for managing 10 employees, live availability, and customer appointments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
